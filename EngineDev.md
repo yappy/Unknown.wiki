@@ -1,3 +1,6 @@
+# SDL2 tutorial
+http://lazyfoo.net/tutorials/SDL/index.php
+
 # Game and apps base engine development
 
 ## Application base
