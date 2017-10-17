@@ -4,7 +4,7 @@
 - [x] Initialize SDL
 - [x] Create window
 - [ ] Full screen switch
-- [ ] Screen saver control
+- [x] Screen saver control
 - [x] Simple frame control
 - [ ] FPS measurement
 - [ ] Auto frame skip
