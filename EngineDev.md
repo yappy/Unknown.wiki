@@ -12,6 +12,11 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [ ] FPS measurement
 - [ ] Auto frame skip
 
+## Config file
+- [x] Default key-value set
+- [x] Load and store
+- [ ] Valid value filter
+
 ## Graphics
 - [ ] Initialize SDL_image
 - [ ] Image loading and management, rendering
