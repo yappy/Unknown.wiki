@@ -17,6 +17,12 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [x] Load and store
 - [ ] Valid value filter
 
+## Threading
+- [ ] Threading
+- [ ] Cancellable
+- [ ] Cancel and join at destruct
+- [ ] Exception awareness
+
 ## Graphics
 - [ ] Initialize SDL_image
 - [ ] Image loading and management, rendering
