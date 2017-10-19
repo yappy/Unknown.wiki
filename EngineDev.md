@@ -18,8 +18,8 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [ ] Valid value filter
 
 ## Threading
-- [ ] Threading
-- [ ] Cancellable
+- [ ] Threading (thread pool?)
+- [ ] Cancellable task
 - [ ] Cancel and join at destruct
 - [ ] Exception awareness
 
