@@ -30,8 +30,8 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [ ] Font loading and management, rendering
 
 ## Input
-- [ ] Input management class
-- [ ] Keyboard (not natural for real machine...)
+- [x] Input management class
+- [x] Keyboard (not natural for real machine...)
 - [ ] Joystick (the most natural)
 - [ ] Touch (cannot be tested on PC...)
 - [ ] Mouse (useful for touch emulation?)
