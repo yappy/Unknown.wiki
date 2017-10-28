@@ -3,6 +3,12 @@ http://lazyfoo.net/tutorials/SDL/index.php
 
 # Game and apps base engine development
 
+## Build
+- [x] Linux (Debian)
+- [ ] Raspbian
+- [ ] Mac OS
+- [ ] Windows
+
 ## Application base
 - [x] Initialize SDL
 - [x] Create window
