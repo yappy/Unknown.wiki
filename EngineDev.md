@@ -7,7 +7,7 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [x] Linux (Debian)
 - [ ] Raspbian
 - [ ] Mac OS
-- [ ] Windows
+- [x] Windows
 
 ## Application base
 - [x] Initialize SDL
@@ -30,17 +30,17 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [ ] Exception awareness
 
 ## Graphics
-- [ ] Initialize SDL_image
-- [ ] Image loading and management, rendering
-- [ ] Initialize SDL_ttf
-- [ ] Font loading and management, rendering
+- [x] Initialize SDL_image
+- [x] Image loading and management, rendering
+- [x] Initialize SDL_ttf
+- [x] Font loading and management, rendering
 
 ## Input
 - [x] Input management class
 - [x] Keyboard (not natural for real machine...)
 - [ ] Joystick (the most natural)
 - [ ] Touch (cannot be tested on PC...)
-- [ ] Mouse (useful for touch emulation?)
+- [x] Mouse (useful for touch emulation?)
 
 ## Sound
 - [ ] Initialize SDL_mixer
