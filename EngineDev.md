@@ -43,6 +43,7 @@ http://lazyfoo.net/tutorials/SDL/index.php
 - [x] Mouse (useful for touch emulation?)
 
 ## Sound
-- [ ] Initialize SDL_mixer
-- [ ] BGM
-- [ ] SE
+- [x] Initialize SDL_mixer
+- [x] BGM
+  - [ ] Intro + loop
+- [x] SE
